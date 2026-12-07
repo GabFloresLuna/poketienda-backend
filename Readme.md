@@ -192,6 +192,18 @@ cd ms-productos
 
 En Windows: `.\mvnw.cmd test`
 
+## Documentación
+
+Los documentos del proyecto están en la carpeta `docs/`:
+
+| Documento | Archivo |
+|---|---|
+| Documentación de APIs (Anexo 3), los 32 endpoints con roles y códigos HTTP | [docs/documentacion-apis.xlsx](docs/documentacion-apis.xlsx) |
+| Documento de APIs e integración (Anexo 2), con los casos exitosos y de error | [docs/documento-integracion.docx](docs/documento-integracion.docx) |
+| Pruebas de los endpoints en Swagger (109 pruebas) | [docs/pruebas-endpoints.docx](docs/pruebas-endpoints.docx) |
+
+El ERS, el manual de usuario y el documento de cobertura del testing están en el [repositorio del frontend](https://github.com/GabFloresLuna/poketienda-frontend#documentación).
+
 ## Trabajo en equipo
 
 - Una rama por funcionalidad, por ejemplo `productos/crud-categorias`.
